@@ -1,5 +1,5 @@
 {
-  "title": "台股每日分析 (2026-12-02)",
+  "title": "台股每日分析 (2026-12-03)",
   "written_report": {
     "stock_market": "台股行情分析生成暫時失敗，請稍候重試或檢查 API 設定。",
     "industry_analysis": "目前無產業分析資料。",
@@ -27,57 +27,48 @@
     },
     {
       "show": "CNBC Business News Update",
-      "title": "Market Open: Stocks Mixed, Warren Buffett Dies at 96, Huang Testimony Disappoints • 12/2/26",
+      "title": "Market Midday: Stocks Mixed, Nvidia CEO Grilled, Chips Found in Satellites Targeting U.S.",
       "link": "https://www.cnbc.com",
-      "pubDate": "2026/12/02",
+      "pubDate": "2026/12/03",
       "stocks": [],
       "issues": [],
-      "summary": "[12/02] CNBC Business News Update 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/03] CNBC Business News Update 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     },
     {
       "show": "財經一路發",
-      "title": "輝達逐步沉淪！ Anthropic 旭日東昇？ 2026.12.02",
-      "link": "https://open.firstory.fm/story/cmx610414036l01z42qoy05zr",
-      "pubDate": "2026/12/02",
+      "title": "美股本益比大降30%   買點到了？ 2026.12.03",
+      "link": "https://open.firstory.fm/story/cmx7gkeb4071b010mah5564xe",
+      "pubDate": "2026/12/03",
       "stocks": [],
       "issues": [],
-      "summary": "[12/02] 財經一路發 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/03] 財經一路發 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     },
     {
       "show": "財富旺得福",
-      "title": "【財富汪得福】AI交易熱再起│汪潔民   20261202",
-      "link": "https://open.firstory.fm/story/cmx56iq2h019l01x7bmf64czl",
-      "pubDate": "2026/12/02",
+      "title": "【財富汪得福】仁勳出席台積電設廠，AI順了嗎？│汪潔民   20261203",
+      "link": "https://open.firstory.fm/story/cmx6syccq03uf01x70zf5dxmv",
+      "pubDate": "2026/12/03",
       "stocks": [],
       "issues": [],
-      "summary": "[12/02] 財富旺得福 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
-    },
-    {
-      "show": "只要錢長大",
-      "title": "外資在ETF上下其手!今年的投信順風車,跟過去不太一樣?法人提前卡位2027年 口袋名單有誰?除了會上車,懂得下車才是真功夫?【20261205只要錢長大(完整版)*鄭明娟(謝明哲×陳奇琛)】",
-      "link": "https://www.youtube.com/watch?v=978SNOfFsFk",
-      "pubDate": "2026/12/02",
-      "stocks": [],
-      "issues": [],
-      "summary": "[12/02] 只要錢長大 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/03] 財富旺得福 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     },
     {
       "show": "財經號角",
-      "title": "2026/12/2(三)巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?【早晨財經速解讀】",
-      "link": "https://www.youtube.com/watch?v=H41ltS9C5_0",
-      "pubDate": "2026/12/02",
+      "title": "2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?【早晨財經速解讀】",
+      "link": "https://www.youtube.com/watch?v=OAMCHF-82e8",
+      "pubDate": "2026/12/03",
       "stocks": [],
       "issues": [],
-      "summary": "[12/02] 財經號角 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/03] 財經號角 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     },
     {
       "show": "財訊",
-      "title": "巴菲特辭世》從11歲開始接觸股市到累積1600億美元財富",
-      "link": "https://www.youtube.com/shorts/mbFruWU0NXY",
-      "pubDate": "2026/12/02",
+      "title": "【會員影片節選】股市震盪中迎慢牛 股債急殺後的配置策略｜ #產業投資通 EP09",
+      "link": "https://www.youtube.com/watch?v=6qBsR-e9Ufw",
+      "pubDate": "2026/12/03",
       "stocks": [],
       "issues": [],
-      "summary": "[12/02] 財訊 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/03] EP09 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     }
   ],
   "podcast_script": [
@@ -90,5 +81,5 @@
       "text": "對啊，大家先看看相關影音內容，祝大家操作順利！"
     }
   ],
-  "date": "2026-12-02"
+  "date": "2026-12-03"
 }
