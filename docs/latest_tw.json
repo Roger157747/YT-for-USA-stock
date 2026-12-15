@@ -1,5 +1,5 @@
 {
-  "title": "台股每日分析 (2026-12-14)",
+  "title": "台股每日分析 (2026-12-15)",
   "written_report": {
     "stock_market": "台股行情分析生成暫時失敗，請稍候重試或檢查 API 設定。",
     "industry_analysis": "目前無產業分析資料。",
@@ -27,57 +27,48 @@
     },
     {
       "show": "CNBC Business News Update",
-      "title": "Market Close: Stocks End Week Lower, Energy Stocks Tank, Cybersecurity Concerns Grow",
+      "title": "Market Open: Stocks Open Higher, Latest Inflation Data, Pfizer Slips On Weak Guidance",
       "link": "https://www.cnbc.com",
-      "pubDate": "2026/12/11",
+      "pubDate": "2026/12/15",
       "stocks": [],
       "issues": [],
-      "summary": "[12/11] CNBC Business News Update 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/15] CNBC Business News Update 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     },
     {
       "show": "財經一路發",
-      "title": "財經觀點｜聯準會升息造成美股暴跌？市場擔心什麼？ 2026.12.11",
-      "link": "https://open.firstory.fm/story/cmxiwo8q309qr01yifu7f0i0u",
-      "pubDate": "2026/12/11",
+      "title": "2027台灣的考驗 2026.12.15",
+      "link": "https://open.firstory.fm/story/cmxom6uqk00a101w40jbg7wlv",
+      "pubDate": "2026/12/15",
       "stocks": [],
       "issues": [],
-      "summary": "[12/11] 財經一路發 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/15] 財經一路發 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     },
     {
       "show": "財富旺得福",
-      "title": "【財富汪得福】2027EPS成長33.6%！│汪潔民 20261214",
-      "link": "https://open.firstory.fm/story/cmxmc87b401zx01x4bh51duzn",
-      "pubDate": "2026/12/14",
+      "title": "【財富汪得福】華爾街：美股明年看漲20%！ │汪潔民 20261215",
+      "link": "https://open.firstory.fm/story/cmxntkzio070v010ohbgfg54p",
+      "pubDate": "2026/12/15",
       "stocks": [],
       "issues": [],
-      "summary": "[12/14] 財富旺得福 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
-    },
-    {
-      "show": "只要錢長大",
-      "title": "股神傳奇謝幕!用巴菲特鐵律挖出台股隱藏黑馬?不是賺多少,而是不虧損的\"菲\"凡選股秘訣!我也想當股神 以三大指標來擇優布局!｜20261212只要錢長大(完整版)*鄭明娟(俞伯超×呂漢威)",
-      "link": "https://www.youtube.com/watch?v=1FYR1tEHCbU",
-      "pubDate": "2026/12/12",
-      "stocks": [],
-      "issues": [],
-      "summary": "[12/12] 只要錢長大 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/15] 財富旺得福 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     },
     {
       "show": "財經號角",
-      "title": "2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】",
-      "link": "https://www.youtube.com/watch?v=V1OowMl34Yg",
-      "pubDate": "2026/12/14",
+      "title": "2026/12/15(二)甲骨文止血 AI缺錢不缺訂單?反彈無力!美股再探底?【早晨財經速解讀】",
+      "link": "https://www.youtube.com/watch?v=xNHkuiZvJys",
+      "pubDate": "2026/12/15",
       "stocks": [],
       "issues": [],
-      "summary": "[12/14] 財經號角 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/15] 財經號角 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     },
     {
       "show": "財訊",
-      "title": "郭元益第五代扮推手 傳統大餅變時尚甜點｜#財訊不漏接 EP072 #財訊podcast #郭元益",
-      "link": "https://www.youtube.com/watch?v=_C5FewbREgg",
-      "pubDate": "2026/12/12",
+      "title": "熬過十年寒冬 富士軟片砸百億擴產｜#投資IN總經 EP106",
+      "link": "https://www.youtube.com/watch?v=ziH3r81YUuc",
+      "pubDate": "2026/12/15",
       "stocks": [],
       "issues": [],
-      "summary": "[12/12] EP072 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/15] EP106 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     }
   ],
   "podcast_script": [
@@ -90,5 +81,5 @@
       "text": "對啊，大家先看看相關影音內容，祝大家操作順利！"
     }
   ],
-  "date": "2026-12-14"
+  "date": "2026-12-15"
 }
