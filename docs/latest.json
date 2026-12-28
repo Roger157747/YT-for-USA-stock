@@ -1,5 +1,5 @@
 {
-  "title": "美股每日聲報 (2026-12-27)",
+  "title": "美股每日聲報 (2026-12-28)",
   "written_report": {
     "stock_analysis": "分析生成暫時失敗，請稍候重試或檢查 API 設定。",
     "fund_flow": "目前無資金流動資料。",
@@ -62,21 +62,21 @@
     },
     {
       "show": "財經號角",
-      "title": "2026/12/24(四)年底聖誕劫 多頭能翻身?月線連三黑 美股到底了?【早晨財經速解讀】",
-      "link": "https://www.youtube.com/watch?v=PCE88SNb_r8",
-      "pubDate": "2026/12/24",
+      "title": "2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】",
+      "link": "https://www.youtube.com/watch?v=tCPh30kLqTk",
+      "pubDate": "2026/12/28",
       "stocks": [],
       "issues": [],
-      "summary": "[12/24] 財經號角 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/28] 財經號角 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     },
     {
       "show": "財訊",
-      "title": "預售屋解約潮燒出774億元！台中1122件全台最多、台南增逾4倍",
-      "link": "https://www.youtube.com/shorts/nebyxbR9vEA",
-      "pubDate": "2026/12/26",
+      "title": "普發1萬元時程出爐！1/20開放預登記、最快1/26入帳　ATM、郵局年後開放",
+      "link": "https://www.youtube.com/shorts/g5tv63Hk6Rw",
+      "pubDate": "2026/12/27",
       "stocks": [],
       "issues": [],
-      "summary": "[12/26] 財訊 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+      "summary": "[12/27] 財訊 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
     }
   ],
   "podcast_script": [
@@ -89,5 +89,5 @@
       "text": "對啊，大家先看看各影音節目的最新內容，祝大家投資順利！"
     }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-28"
 }
