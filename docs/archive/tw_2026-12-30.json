@@ -1,0 +1,85 @@
+{
+  "title": "台股每日分析 (2026-12-30)",
+  "written_report": {
+    "stock_market": "台股行情分析生成暫時失敗，請稍候重試或檢查 API 設定。",
+    "industry_analysis": "目前無產業分析資料。",
+    "fund_flow": "目前無三大法人資金流動資料。",
+    "stock_recommendations": "目前無個股推薦。"
+  },
+  "finance_shows": [
+    {
+      "show": "股癌",
+      "title": "EP726 | 🎄",
+      "link": "https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/75cd35b2-8a0b-4079-976e-62282d0c8336",
+      "pubDate": "2026/12/26",
+      "stocks": [],
+      "issues": [],
+      "summary": "[12/26] EP726 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+    },
+    {
+      "show": "財報狗-掌握台股美股時事議題",
+      "title": "590.【財經時事放大鏡】Ada 讓機器人不再阿達",
+      "link": "https://open.firstory.fm/story/cmy1qlaws01qg01s9h2lf3wrm",
+      "pubDate": "2026/12/24",
+      "stocks": [],
+      "issues": [],
+      "summary": "[12/24] 財報狗-掌握台股美股時事議題 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+    },
+    {
+      "show": "CNBC Business News Update",
+      "title": "Market Close: Stocks Fall, Bond Yields Rise, House Democrats Call Tech Leaders to Testify",
+      "link": "https://www.cnbc.com",
+      "pubDate": "2026/12/29",
+      "stocks": [],
+      "issues": [],
+      "summary": "[12/29] CNBC Business News Update 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+    },
+    {
+      "show": "財經一路發",
+      "title": "聽，阮大哥的！｜全球房市亮黃燈 2026.12.29",
+      "link": "https://open.firstory.fm/story/cmy8noi7q06vi01s0d6jeepp6",
+      "pubDate": "2026/12/29",
+      "stocks": [],
+      "issues": [],
+      "summary": "[12/29] 財經一路發 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+    },
+    {
+      "show": "財富旺得福",
+      "title": "【財富汪得福】台股封關倒數，外資連四買！│汪潔民   20261230",
+      "link": "https://open.firstory.fm/story/cmy98sxo60iv201uw9mmlh855",
+      "pubDate": "2026/12/30",
+      "stocks": [],
+      "issues": [],
+      "summary": "[12/30] 財富旺得福 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+    },
+    {
+      "show": "財經號角",
+      "title": "2026/12/30(三)標普死亡交叉 美債回5%!2027年資金大考驗 全球經濟被綁架?【早晨財經速解讀】",
+      "link": "https://www.youtube.com/watch?v=wqxVl7tkrzw",
+      "pubDate": "2026/12/30",
+      "stocks": [],
+      "issues": [],
+      "summary": "[12/30] 財經號角 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+    },
+    {
+      "show": "財訊",
+      "title": "高階金融人才回台不易 新加坡是怎麼做的？｜#聽了財知道 EP38 精彩片段",
+      "link": "https://www.youtube.com/shorts/jFu6a9nUKEo",
+      "pubDate": "2026/12/29",
+      "stocks": [],
+      "issues": [],
+      "summary": "[12/29] EP38 重點整理：內容獲取暫時失敗，請至原影音連結觀看。"
+    }
+  ],
+  "podcast_script": [
+    {
+      "speaker": "HsiaoChen",
+      "text": "不好意思，今天我們的台股 AI 生成系統遇到了一些問題，請明天再收聽我們的精彩解析！"
+    },
+    {
+      "speaker": "YunJhe",
+      "text": "對啊，大家先看看相關影音內容，祝大家操作順利！"
+    }
+  ],
+  "date": "2026-12-30"
+}
